@@ -1,0 +1,29 @@
+# ====== Document Conversion Pipeline ======
+# Pin versions to ensure docling_patches/ compatibility
+
+# DOCX to Markdown (patched via step2_to_markdown/docling_patches/)
+docling==2.72.0
+docling-core==2.64.0
+
+# PDF hybrid converter (text pages: pymupdf4llm, visual pages: Gemini Vision)
+pymupdf4llm==0.2.9
+PyMuPDF==1.26.7
+
+# Native table extraction
+openpyxl==3.1.5
+python-docx==1.2.0
+python-pptx==1.0.2
+
+# LLM for visual PDF pages + column header inference
+google-generativeai==0.8.6
+
+# Utils
+python-dotenv==1.0.1
+lxml
+pillow>=10.0.0
+pyOpenSSL>=23.0.0
+
+# ====== OPTIONAL: LightOnOCR for image text extraction ======
+# torch>=2.0.0
+# pypdfium2>=4.0.0
+# pip install git+https://github.com/huggingface/transformers
